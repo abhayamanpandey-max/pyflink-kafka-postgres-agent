@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Ignore local data exports
+cleaned_activity.csv
+
+# Ignore Docker runtime states and volumes
+.docker/
+docker-compose.override.yml
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# System specific files
+.DS_Store
+Thumbs.db
